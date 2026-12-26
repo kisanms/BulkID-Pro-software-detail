@@ -68,9 +68,8 @@ export function SpecsAndFaq() {
                         {item.q}
                       </span>
                       <ChevronDown
-                        className={`w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200 ${
-                          isOpen ? 'rotate-180 text-[#2563EB]' : ''
-                        }`}
+                        className={`w-5 h-5 text-slate-400 shrink-0 transition-transform duration-200 ${isOpen ? 'rotate-180 text-[#2563EB]' : ''
+                          }`}
                       />
                     </button>
                     {isOpen && (
@@ -185,7 +184,9 @@ export function ActionModal({ modalState, onClose }) {
 
         <div className="mt-6 flex flex-col sm:flex-row gap-2.5">
           <a
-            href="#pricing"
+            href="https://drive.google.com/drive/folders/1JQRLZ1dIehbcw0FDTI9zfYqu6tX5sdRB?usp=drive_link"
+            target="_blank"
+            rel="noreferrer"
             onClick={onClose}
             className="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#2563EB] hover:bg-blue-700 text-white text-sm font-semibold transition-colors"
           >
@@ -193,7 +194,7 @@ export function ActionModal({ modalState, onClose }) {
             <span>Start Setup (.exe)</span>
           </a>
           <a
-            href="https://wa.me/919999999999?text=Hi%2C%20I%20want%20to%20activate%20BulkID%20Pro"
+            href="https://wa.me/916354488125?text=Hi%2C%20I%20want%20to%20activate%20BulkID%20Pro"
             target="_blank"
             rel="noreferrer"
             className="flex-1 inline-flex items-center justify-center gap-2 py-3 px-4 rounded-xl bg-[#10B981] hover:bg-emerald-600 text-white text-sm font-semibold transition-colors"
